@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pratiques agroécologiques des vignerons</title>
+<meta name="claude:search" content="Questionnaire mobile du rapport de mission Oé pour les vignerons partenaires, sur 25 pratiques agroécologiques (couverts, haies, agroforesterie, cuivre, eau…). Pour chaque pratique : déjà mise en place, prévue en 2027, envie plus tard ou non. Part des vignes concernée et intention d'augmenter en 2027, avec un détail dépliable objectif et mise en pratique. Un onglet décrit chaque pratique. Coordonnées pré-remplies par lien personnel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FCF9F2,#14211c);--card:light-dark(#F8F4E9,#1d2e27);--ink:light-dark(#2B433B,#EDE8DC);
+--sap:#2B433B;--til:#B6CC8F;--pec:#EFA97C;--sab:#F0C78B;--line:light-dark(#e3dccb,#2f4339)}
+:root{--mut:light-dark(#6F7A72,#a3b2a8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
+p{margin:0}
+.serif{font-family:Lora,Georgia,serif}
+header{background:var(--sap);color:#FCF9F2;padding:14px 16px}
+header .in{max-width:720px;margin:auto;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header b{font-size:20px;letter-spacing:-.01em}
+nav{display:flex;gap:6px}
+nav a{color:#FCF9F2;text-decoration:none;padding:8px 12px;border-radius:999px;font-size:14px;border:1px solid #ffffff33}
+nav a[aria-current]{background:var(--til);color:var(--sap);border-color:var(--til)}
+.bar{display:flex;gap:4px;padding:0 6px 6px;background:var(--sap)}
+.bar button{flex:1;min-height:0;height:auto;padding:5px 0;margin:0;border:0;border-radius:0;background:transparent;cursor:pointer}
+.bar button i{display:block;height:6px;border-radius:3px;background:#ffffff30;transition:background .3s}
+.bar button.d i{background:var(--til)}
+.bar button.m i{background:var(--pec)}
+.bar button[aria-current=step] i{outline:2px solid #FCF9F2;outline-offset:1px}
+.pr.todo{box-shadow:inset 4px 0 0 var(--pec)}
+.pr.todo h3::after{content:'Sans réponse';margin-left:8px;font-size:12px;font-weight:600;color:var(--sap);background:var(--pec);border-radius:999px;padding:2px 8px;vertical-align:middle}
+.miss{background:var(--card);border-left:4px solid var(--pec);border-radius:12px;padding:12px 14px;margin:12px 0;display:grid;gap:6px}
+.miss button{justify-self:start;min-height:0;padding:6px 12px;font-size:14px}
+main{max-width:720px;margin:auto;padding:22px 16px 120px}
+.demo{font-size:13px;color:var(--mut);margin-bottom:16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.demo button{font-size:13px;padding:4px 10px;min-height:0}
+.kick{color:var(--mut);font-size:14px;margin-bottom:6px}
+h1{font-size:clamp(30px,6vw,44px);letter-spacing:-.02em;margin-bottom:14px}
+h2{font-size:clamp(24px,5vw,32px);margin-bottom:8px}
+.lead{font-family:Lora,serif;font-size:17px;margin-bottom:20px}
+.hero{background:var(--sap);color:#FCF9F2;border-radius:20px;padding:24px;margin-bottom:22px;position:relative;overflow:hidden}
+.hero svg{position:absolute;right:-10px;bottom:-10px;width:46%;max-width:230px;opacity:.95}
+.hero h1{color:#FCF9F2;max-width:70%}
+.hero .lead{max-width:62%}
+.hz{display:grid;gap:10px;margin:18px 0}
+.hz div{display:flex;gap:12px;align-items:center;background:var(--card);padding:12px 14px;border-radius:14px}
+.dot{width:14px;height:14px;border-radius:50%;flex:none}
+.f{background:var(--til)}.p{background:var(--sab)}.e{background:var(--pec)}.n{background:var(--line)}
+button,.btn{font:inherit;font-size:16px;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 16px;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--pec);outline-offset:2px}
+.go{background:var(--sap);color:#FCF9F2;border-color:var(--sap);font-weight:600;padding:10px 24px}
+:root[data-theme=dark] .go{background:var(--til);color:var(--sap);border-color:var(--til)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .go{background:var(--til);color:var(--sap);border-color:var(--til)}}
+label{display:block;font-size:14px;color:var(--mut);margin:14px 0 4px}
+input,textarea,select{font:inherit;font-size:16px;width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+input.pre{background:var(--card)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips button{font-size:15px;padding:6px 14px}
+.chips button[aria-pressed=true]{background:var(--sap);color:#FCF9F2;border-color:var(--sap)}
+.pr{background:var(--card);border-radius:16px;padding:14px;margin-bottom:10px}
+.pr h3{font-size:17px;margin-bottom:2px}
+.pr .h{font-size:14px;color:var(--mut);margin-bottom:10px}
+.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.st button{font-size:13px;padding:6px 4px;border-radius:12px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:4px}
+.st button .dot{width:10px;height:10px}
+.st button[aria-pressed=true]{border-color:var(--sap);border-width:2px;font-weight:600}
+.st button[aria-pressed=true][data-s=f]{background:var(--til);color:var(--sap)}
+.st button[aria-pressed=true][data-s=p]{background:var(--sab);color:var(--sap)}
+.st button[aria-pressed=true][data-s=e]{background:var(--pec);color:var(--sap)}
+.sub{margin-top:10px;font-size:14px;color:var(--mut)}
+.sub .chips button{font-size:13px;min-height:36px;padding:4px 12px}
+.foot{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.foot .in{max-width:720px;margin:auto;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.foot small{color:var(--mut);font-size:13px}
+.ok{background:var(--til);color:var(--sap);border-radius:16px;padding:16px;margin:16px 0}
+.sum{display:grid;gap:6px;margin:12px 0}
+.sum div{display:flex;gap:10px;align-items:baseline}
+.sum b{font-size:28px;min-width:2ch}
+pre{background:var(--card);padding:12px;border-radius:12px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.th{margin:26px 0 10px;display:flex;align-items:center;gap:10px}
+.th span{background:var(--til);color:var(--sap);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.m{border-top:1px solid var(--line);padding:12px 0}
+.m h3{font-size:17px}.m p{font-family:Lora,serif;font-size:15px}
+.m em{font-style:normal;color:var(--mut);font-size:13px;font-family:Figtree,sans-serif}
+.extra li{margin-bottom:6px}
+.info{display:inline-grid;place-items:center;vertical-align:middle;border:0;background:none;padding:6px;margin:-6px -6px -6px 0;min-height:0;min-width:0;color:var(--mut);border-radius:50%}
+.info .i{width:17px;height:17px;border-radius:50%;border:1.2px solid var(--mut);display:grid;place-items:center;font-family:Lora,serif;font-style:italic;font-weight:600;font-size:11px;line-height:1}
+.pr .h{margin-bottom:10px}
+.info[aria-expanded=true] .i{background:var(--sap);border-color:var(--sap);color:#FCF9F2;font-style:normal}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.det{background:var(--bg);border-left:3px solid var(--til);border-radius:8px;padding:10px 12px;margin:-4px 0 12px;font-family:Lora,serif;font-size:15px;display:grid;gap:8px}
+.det b,.m b{font-family:Figtree,sans-serif;font-weight:600}
+.m p{margin-top:6px}.m .mh{color:var(--mut);font-family:Figtree,sans-serif;font-size:14px;margin-top:2px}
+.m h3{font-size:20px}
+.num{display:flex;align-items:center;gap:8px}.num input{max-width:140px}.num span{color:var(--mut);font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:480px){.hero h1,.hero .lead{max-width:100%}.hero svg{position:static;width:60%;margin:10px 0 -24px auto;display:block}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in"><b>Oé · Vignerons</b><nav><a href="#questionnaire" id="nq">Questionnaire</a><a href="#methodes" id="nm">Les pratiques</a></nav></div></header>
+<nav class="bar" id="barw" aria-label="Étapes du questionnaire"></nav>
+<main id="main"></main>
+<div class="foot" id="foot"><div class="in"><button id="prev">Retour</button><small id="stepl"></small><button class="go" id="next">Commencer</button></div></div>
+
+<script>
+{
+const API='https://script.google.com/macros/s/AKfycbw-vKBVuC686Goy2ifHZtEUVriJMdKK912VruwWPdslrnGNLkXlwWA2xmv-VG5zG1h-QQ/exec';
+const CODE=(new URLSearchParams(location.search).get('c')||'').trim();
+let V=null,SENDING=false,ERR='';
+const THEMES=[
+ {id:"sol",t:"Des sols vivants",d:"Couvrir, nourrir et moins perturber le sol.",p:[
+  ["enh","Enherbement de l'inter-rang","Spontané ou semé, permanent ou un rang sur deux.","Limiter l'érosion, nourrir la vie du sol et améliorer la portance pour les engins.","Laisser pousser l'herbe spontanée ou semer un mélange (fétuque, trèfle…), sur tous les rangs ou un sur deux pour limiter la concurrence en eau. Entretien par tonte, broyage ou roulage."],
+  ["couv","Couverts semés et engrais verts","Féverole, vesce, seigle, radis… semés à l'automne, puis roulés ou broyés.","Apporter de l'azote et de la matière organique, structurer le sol avec les racines, le protéger en hiver puis le garder frais en été.","Semer à l'automne un mélange de légumineuses (féverole, vesce), céréales (seigle, avoine) et crucifères (radis). Au printemps, le rouler pour en faire un paillis, ou le broyer, avant qu'il ne concurrence la vigne."],
+  ["rang","Rang géré sans travail intensif","Enherbement ou paillage sous le rang, tonte.","Réduire les passages d'outils inter-ceps, coûteux en temps et en carburant, qui abîment le sol et les ceps.","Laisser une flore basse sous le rang et la tondre, semer un couvert bas (trèfle, piloselle) ou pailler (paille, BRF, broyat de sarments). Certains alternent travail du sol et enherbement d'une année sur l'autre."],
+  ["tcs","Travail du sol réduit","Plus superficiel, sans labour ni décavaillonnage profonds.","Préserver la structure du sol, ses vers de terre et ses champignons, limiter le tassement et la consommation de gazole.","Supprimer le labour et le décavaillonnage profonds, travailler en surface (moins de 5 à 10 cm), ne travailler qu'une partie des rangs."],
+  ["mo","Compost ou fumier","Y compris compost de marc et de sarments.","Nourrir la vie du sol et augmenter durablement sa matière organique, donc le carbone stocké.","Épandre du compost mûr ou du fumier (souvent 5 à 10 t/ha tous les 2 à 3 ans), composter le marc et les sarments du domaine. Préférer la matière organique stable aux engrais azotés solubles."],
+  ["diag","Observer et suivre le sol et la biodiversité","Test bêche, analyse biologique, comptages, diagnostic de ferme.","Connaître l'état de ses sols et du vivant pour piloter ses pratiques et suivre les progrès dans le temps.","Test bêche, comptage des vers de terre, analyse biologique du sol, observation des oiseaux ou des insectes (protocoles OAB), diagnostic global (EcoFarms/Symbioz). Refaire les mêmes mesures tous les 2 à 3 ans."]
+ ]},
+ {id:"bio",t:"Biodiversité et paysage",d:"Faire revenir le vivant autour et dans les vignes.",p:[
+  ["haie","Plantation de haies","Haies champêtres en bordure ou en travers des parcelles.","Accueillir les auxiliaires (oiseaux, chauves-souris, insectes), couper le vent, freiner le ruissellement, apporter de l'ombre.","Haies de plusieurs étages en essences locales (aubépine, cornouiller, sureau…), en bordure, en tête de rang ou le long des fossés. Pailler les jeunes plants. Certaines plantes de haies peuvent aussi être cueillies et valorisées."],
+  ["agro","Agroforesterie","Arbres plantés dans les rangs ou en bordure des parcelles.","Apporter ombre et fraîcheur, faire remonter l'eau et les minéraux profonds, stocker du carbone, accueillir la biodiversité.","Planter des arbres dans la vigne (à la place d'un cep, tous les quelques rangs) ou en bout de rang : fruitiers, cormiers, mûriers, essences forestières, taillés en hauteur pour laisser passer les engins."],
+  ["fleur","Bandes fleuries, prairies, jachères","Zones semées ou laissées en fleurs.","Nourrir les pollinisateurs et les insectes auxiliaires, leur offrir des refuges.","Semer des bandes fleuries mellifères en bordure ou dans les tournières, laisser fleurir l'inter-rang avant de le tondre, mettre en prairie les parcelles arrachées plutôt que de les laisser nues."],
+  ["refuge","Aménagements pour la faune","Mares, murets en pierre sèche, nichoirs, gîtes à chauves-souris.","Accueillir les prédateurs naturels des ravageurs (chauves-souris et mésanges contre les vers de la grappe) et la biodiversité en général.","Poser des nichoirs à mésanges, des gîtes à chauves-souris et des perchoirs à rapaces, creuser ou restaurer une mare, entretenir des murets en pierre sèche, laisser des tas de pierres et de bois."],
+  ["pat","Pâturage dans les vignes","Moutons, volailles… en hiver ou toute l'année.","Gérer l'herbe sans machine, fertiliser le sol, réduire les passages de tracteur.","Faire pâturer des moutons en hiver, entre vendanges et débourrement, souvent avec un berger voisin, ou des races de petite taille (Southdown) plus longtemps. Volailles ou oies sur certaines parcelles."],
+  ["ruche","Ruches et pollinisateurs","Ruches au domaine ou accueil d'un apiculteur.","Soutenir les pollinisateurs et témoigner de la qualité du milieu.","Installer des ruches ou accueillir un apiculteur voisin, avec des bandes fleuries et des haies mellifères, et ne pas traiter pendant les floraisons voisines."],
+  ["massale","Diversité des cépages et des plants","Sélection massale, cépages anciens ou oubliés, plusieurs cépages par parcelle.","Préserver la diversité génétique de la vigne, mieux résister aux maladies et au climat.","Replanter avec des bois prélevés sur les meilleures vieilles vignes du domaine (sélection massale) plutôt qu'avec quelques clones, conserver des cépages anciens ou locaux, complanter plusieurs cépages."]
+ ]},
+ {id:"sante",t:"Santé de la vigne",d:"Protéger la vigne avec moins d'intrants.",p:[
+  ["cuivre","Réduction du cuivre","Moins de 3 kg/ha/an en moyenne.","Éviter que le cuivre s'accumule dans les sols, où il nuit à la vie du sol sur le long terme.","Baisser les doses par passage, bien régler le pulvérisateur (panneaux récupérateurs), traiter juste avant les pluies."],
+  ["tis","Tisanes, purins, biocontrôle","Prêle, ortie, osier, huiles essentielles…","Renforcer les défenses de la vigne et réduire les doses de cuivre et de soufre.","Ajouter aux traitements des tisanes ou décoctions (prêle, osier, ortie), des huiles essentielles (orange douce) ou des produits de biocontrôle autorisés en bio (bicarbonate de potassium, micro-organismes)."],
+  ["oad","Outils d'aide à la décision","Modèles de risque, station météo, capteurs.","Traiter au bon moment, et seulement si c'est nécessaire.","Station météo connectée et modèle de risque mildiou et oïdium (Decitrait, Movida, RIMpro…), capteurs d'humectation, bulletins de santé du végétal. Adapter la dose au feuillage réel."],
+  ["bd","Méthodes biodynamiques","Préparations 500 et 501, calendrier, que vous soyez certifié ou non.","Considérer le domaine comme un organisme vivant pour stimuler la vie du sol et la vigueur de la vigne.","Pulvériser la bouse de corne (500) sur le sol et la silice de corne (501) sur le feuillage, utiliser le compost biodynamique, suivre le calendrier des rythmes lunaires. Certifié (Demeter, Biodyvin) ou non."],
+  ["piwi","Cépages résistants ou tolérants","Variétés résistantes au mildiou et à l'oïdium.","Diviser fortement le nombre de traitements (souvent 2 à 3 par an au lieu de 10 à 15).","Planter des variétés résistantes (Artaban, Floréal, Vidoc, Voltis, Souvignier gris…) sur une partie du vignoble, selon ce que l'appellation autorise. Garder 1 ou 2 traitements pour que les résistances tiennent."],
+  ["taille","Taille respectueuse","Respect des flux de sève, moins de grosses plaies.","Allonger la vie des ceps et limiter les maladies du bois (esca, BDA).","Tailler toujours du même côté pour garder des flux de sève continus, éviter les grosses plaies sur le vieux bois, laisser un chicot de dessèchement (méthodes Poussard, Simonit & Sirch)."],
+  ["complant","Longévité du vignoble","Complanter, recéper, surgreffer plutôt qu'arracher.","Garder des vignes vieilles, plus profondément enracinées et plus résistantes, et éviter le sol nu après un arrachage.","Remplacer les ceps manquants un à un plutôt que d'arracher la parcelle, recéper un cep atteint d'esca à partir d'un gourmand, surgreffer pour changer de cépage sans arracher."]
+ ]},
+ {id:"eau",t:"Eau, climat, matériel et collectif",d:"S'adapter, consommer moins et avancer ensemble.",p:[
+  ["eau","Gestion de l'eau","Récupération de pluie, baissières, keyline, anti-ruissellement.","Garder l'eau de pluie dans les parcelles, recharger le sol et limiter l'érosion.","Creuser des baissières (fossés à niveau) ou travailler en keyline pour ralentir et infiltrer l'eau, enherber tournières et fossés, récupérer l'eau des toits pour les traitements."],
+  ["clim","Adaptation au climat","Ombrage, hauteur de feuillage, densité de plantation.","Mieux supporter chaleur et sécheresse, éviter les coups de soleil sur les raisins.","Garder plus de feuillage au-dessus des grappes et effeuiller moins, rehausser le palissage, ombrer (arbres, filets), revoir la densité de plantation à la replantation."],
+  ["pass","Moins de passages de tracteur","Regrouper ou supprimer des traitements et des tours d'entretien.","Moins de tassement du sol, moins de gazole, moins d'émissions.","Combiner plusieurs opérations en un seul passage, traiter plusieurs rangs à la fois, supprimer les traitements et les tontes peu utiles grâce aux outils d'aide à la décision."],
+  ["leger","Matériel léger, électrique ou traction animale","Enjambeur léger, robot électrique, cheval…","Limiter le tassement du sol et la consommation d'énergie fossile.","Enjambeur ou chenillard léger, robot ou tracteur électrique, traction animale (cheval, mulet) sur les parcelles qui s'y prêtent, outils électriques portatifs (sécateurs, tondeuses)."],
+  ["collectif","Travail en collectif","GIEE, groupe Dephy, CUMA, échanges entre vignerons.","Partager les essais, le matériel et les retours d'expérience pour progresser plus vite et à moindre coût.","Participer à un GIEE ou à un groupe Dephy, partager du matériel en CUMA, organiser des visites croisées entre domaines, mener des essais avec des voisins ou un technicien."]
+ ]}
+];
+const PALL=THEMES.flatMap(t=>t.p);
+const ALL=THEMES.flatMap(t=>t.p.map(p=>({id:p[0],n:p[1],h:p[2],th:t.t})));
+const STATUS=[['f','Déjà mise en place'],['p','Prévu en 2027'],['e','Envie, plus tard'],['n','Non / pas concerné']];
+const PARTS=['Moins de 25 %','Entre 25 et 75 %','Plus de 75 %'];
+const PCT=new Set(['enh','couv','rang','tcs','mo','pat','cuivre','tis','bd','piwi','taille','complant','clim','pass','leger']);
+const NEXT=[['same','Je ne vais pas augmenter'],['up','Je veux augmenter']];
+const OPEN=new Set();let HL=false;
+const MISS=id=>{const T=THEMES.find(t=>t.id===id);return T?T.p.filter(p=>!S.r[p[0]]?.s).length:0};
+const NUM={haie:['Combien de mètres de haies au total à ce jour, environ ?','m'],agro:['Combien d\'arbres à ce jour, environ ?','arbres'],cuivre:['Combien de cuivre en moyenne ?','kg/ha/an'],fleur:['Quelle surface au total à ce jour, environ ? (une bande de 100 m sur 3 m = 300 m²)','m²']};
+const NOPE=['Jamais essayé','Essayé, puis arrêté','Pas adapté à mon domaine'];
+const CERTIF=['AB','En conversion AB','Demeter','Biodyvin','Nature & Progrès','HVE','Autre','Aucune'];
+const FREINS=['Temps, main-d\'œuvre','Coût','Matériel adapté','Concurrence en eau des couverts','Manque de références techniques','Risque sur le rendement','Règles de l\'appellation','Foncier (fermage, propriétaire)'];
+const AIDES=['Aide pour trouver des financements','Diagnostic de sol ou de ferme','Journée technique au Domaine Oé','Échanges entre vignerons Oé','Matériel prêté ou acheté en commun','Information et réflexion sur les plants et semences','Valoriser mes pratiques auprès des clients','Aucun'];
+const STEPS=['acc','id',...THEMES.map(t=>t.id),'suite','fin'];
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=i=>document.getElementById(i);
+let S;
+function fresh(code){return{code,step:0,id:{...V},certif:[],r:{},prio:'',freins:[],aides:[],cite:'',com:'',sent:false}}
+const save=()=>{try{localStorage.setItem('oe-agro-'+S.code,JSON.stringify(S))}catch(e){}};
+function load(code){try{const x=JSON.parse(localStorage.getItem('oe-agro-'+code));if(x&&x.code===code)return x}catch(e){}return fresh(code)}
+
+const chips=(key,list,multi)=>`<div class="chips">${list.map(x=>{const on=multi?S[key].includes(x):S[key]===x;return`<button type="button" data-k="${key}" data-v="${esc(x)}" data-m="${multi?1:''}" aria-pressed="${on}">${esc(x)}</button>`}).join('')}</div>`;
+
+function practice(p){const r=S.r[p[0]]||{},o=OPEN.has(p[0]);return`<div class="pr${HL&&!r.s?' todo':''}" id="pr-${p[0]}"><h3>${esc(p[1])}<button type="button" class="info" data-info="${p[0]}" aria-expanded="${o}"><span class="i" aria-hidden="true">${o?'×':'i'}</span><span class="sr">Voir le détail de la pratique</span></button></h3><p class="h">${esc(p[2])}</p>
+${o?`<div class="det"><p><b>Objectif :</b> ${esc(p[3])}</p><p><b>En pratique :</b> ${esc(p[4])}</p></div>`:''}
+<div class="st">${STATUS.map(([s,l])=>`<button type="button" data-p="${p[0]}" data-s="${s}" aria-pressed="${r.s===s}"><span class="dot ${s}"></span>${l}</button>`).join('')}</div>
+${r.s==='f'?`<div class="sub">${PCT.has(p[0])?`Sur quelle part de vos vignes en 2026 ?<div class="chips">${PARTS.map(x=>`<button type="button" data-pp="${p[0]}" data-v="${esc(x)}" aria-pressed="${r.q===x}">${esc(x)}</button>`).join('')}</div>`:''}
+<div style="margin-top:${PCT.has(p[0])?10:0}px">Et en 2027 ?</div><div class="chips">${NEXT.map(([k,l])=>`<button type="button" data-px="${p[0]}" data-v="${k}" aria-pressed="${r.x===k}">${l}</button>`).join('')}</div>
+${NUM[p[0]]?`<label for="n-${p[0]}" style="margin-top:12px">${NUM[p[0]][0]}</label><div class="num"><input id="n-${p[0]}" data-num="${p[0]}" inputmode="decimal" value="${esc(r.v||'')}"><span>${NUM[p[0]][1]}</span></div>`:''}</div>`:''}
+${r.s==='n'?`<div class="sub">Plus précisément ?<div class="chips">${NOPE.map(x=>`<button type="button" data-pn="${p[0]}" data-v="${esc(x)}" aria-pressed="${r.z===x}">${esc(x)}</button>`).join('')}</div>
+${r.z==='Essayé, puis arrêté'?`<label for="w-${p[0]}" style="margin-top:10px">Pourquoi avez-vous arrêté ?</label><input id="w-${p[0]}" data-why="${p[0]}" value="${esc(r.w||'')}">`:''}</div>`:''}</div>`}
+
+function view(){
+ const st=STEPS[S.step],T=THEMES.find(t=>t.id===st);
+ if(st==='acc')return`<div class="hero"><p class="kick" style="color:var(--til)">Rapport de mission Oé 2026</p><h1>Bonjour ${esc(S.id.prenom)}, où en sont vos vignes ?</h1><p class="lead">${ALL.length} pratiques, une touche par pratique. Environ 5 à 10 minutes, sur téléphone ou ordinateur.</p>
+<svg viewBox="0 0 200 160" aria-hidden="true"><path d="M0 130 Q100 112 200 130 V160 H0Z" fill="#B6CC8F"/><g stroke="#F0C78B" stroke-width="4" fill="none" stroke-linecap="round"><path d="M40 128 V70"/><path d="M90 124 V64"/><path d="M140 124 V70"/></g><g fill="#B6CC8F"><circle cx="40" cy="62" r="14"/><circle cx="90" cy="56" r="16"/><circle cx="140" cy="62" r="14"/></g><g fill="#EFA97C"><circle cx="34" cy="80" r="5"/><circle cx="42" cy="84" r="5"/><circle cx="86" cy="76" r="5"/><circle cx="95" cy="80" r="5"/><circle cx="146" cy="82" r="5"/></g><circle cx="172" cy="28" r="14" fill="#F0C78B"/></svg></div>
+<p class="serif" style="margin-bottom:14px">Ce questionnaire est mené dans le cadre du rapport de mission d'Oé, société à mission. Il a un double objectif : recenser les pratiques viticoles que vous avez déjà mises en place, et connaître celles vers lesquelles vous souhaitez aller en 2027 et au-delà.</p>
+<p class="serif">Pour chaque pratique, vous choisissez simplement :</p>
+<div class="st" aria-hidden="true" style="margin-top:10px">${STATUS.map(([s,l])=>`<button type="button" tabindex="-1" style="cursor:default"><span class="dot ${s}"></span>${l}</button>`).join('')}</div>`;
+ if(st==='id')return`<p class="kick">Étape 1 sur 7</p><h2>Vos coordonnées</h2><p class="serif" style="margin-bottom:6px">Nous les avons pré-remplies : corrigez-les si besoin.</p>
+<div class="grid2">${[['dom','Domaine'],['commune','Commune'],['prenom','Prénom'],['nom','Nom'],['tel','Téléphone','tel'],['mail','E-mail','email'],['ha','Surface en vigne (ha)','text']].map(([k,l,ty])=>`<div><label for="f-${k}">${l}</label><input class="pre" id="f-${k}" data-id="${k}" type="${ty||'text'}" ${k==='ha'?'inputmode="decimal"':''} value="${esc(S.id[k])}"></div>`).join('')}</div>
+<label>Certification(s)</label>${chips('certif',CERTIF,1)}${S.certif.includes('Autre')?`<label for="f-certif">Laquelle ?</label><input id="f-certif" value="${esc(S.certifAutre||'')}">`:''}`;
+ if(T){const i=THEMES.indexOf(T);return`<p class="kick">Étape ${i+2} sur 7</p><h2>${esc(T.t)}</h2><p class="serif" style="margin-bottom:16px">${esc(T.d)}</p>${T.p.map(practice).join('')}`}
+ if(st==='suite'){const cand=ALL.filter(p=>['p','e'].includes(S.r[p.id]?.s));return`<p class="kick">Étape 6 sur 7</p><h2>Quelle pratique aimeriez-vous le plus développer dans les 3 ans ?</h2>
+<select id="f-prio" aria-label="Pratique à développer en priorité" style="margin:10px 0 6px"><option value="">Choisir…</option>${(cand.length?cand:ALL).map(p=>`<option ${S.prio===p.n?'selected':''}>${esc(p.n)}</option>`).join('')}<option ${S.prio==='Autre'?'selected':''}>Autre</option></select>
+${(()=>{const p=PALL.find(x=>x[1]===S.prio);return p?`<div class="det" style="margin:8px 0 4px"><p><b>Objectif :</b> ${esc(p[3])}</p><p><b>En pratique :</b> ${esc(p[4])}</p></div>`:S.prio==='Autre'?`<div class="det" style="margin:8px 0 4px"><label for="f-autre" style="margin:0">Laquelle ? Décrivez-la en quelques mots</label><textarea id="f-autre" rows="3">${esc(S.autre||'')}</textarea></div>`:''})()}
+<label>Ce qu'Oé pourrait faire pour vous aider</label>${chips('aides',AIDES,1)}`}
+ if(st==='fin')return`<p class="kick">Étape 7 sur 7</p><h2>Merci ${esc(S.id.prenom)} !</h2>
+${(()=>{const a=ALL.filter(p=>S.r[p.id]?.s).length,ms=THEMES.map(t=>[t,MISS(t.id)]).filter(x=>x[1]);return`<p class="serif" style="margin:4px 0 8px">${a===ALL.length?`Vous avez répondu aux ${ALL.length} pratiques.`:`Vous avez répondu à ${a} pratique${a>1?'s':''} sur ${ALL.length}.`}</p>${ms.length&&!S.sent?`<div class="miss"><b>Il reste ${ALL.length-a} pratique${ALL.length-a>1?'s':''} sans réponse :</b>${ms.map(([t,m])=>`<button type="button" data-goto="${STEPS.indexOf(t.id)}">${esc(t.t)} : ${m} →</button>`).join('')}</div>`:''}`})()}
+${S.sent?`<div class="ok"><b>Vos réponses sont bien arrivées chez Oé.</b> Merci pour votre temps. Si vous voulez corriger quelque chose, revenez sur une étape puis renvoyez : c'est la dernière version qui compte.</div>`:`<label for="f-com">Un commentaire, un message ?</label><textarea id="f-com" rows="5">${esc(S.com)}</textarea>
+<label>Pouvons-nous citer votre domaine dans notre rapport de mission ?</label>${chips('cite',['Oui','De façon anonyme','Non'])}
+<p class="serif" style="margin-top:16px">Vous pouvez revenir en arrière pour modifier une réponse avant d'envoyer.</p>`}`
+}
+
+function methodes(){return`<p class="kick">Recensement</p><h1>Les pratiques agroécologiques en viticulture</h1><p class="lead">Les ${ALL.length} pratiques retenues dans le questionnaire, en 4 familles, et celles laissées de côté.</p>
+${THEMES.map(t=>`<div class="th"><h2 style="font-size:22px;margin:0">${esc(t.t)}</h2><span>${t.p.length}</span></div>${t.p.map(p=>`<div class="m"><h3>${esc(p[1])}</h3><p class="mh">${esc(p[2])}</p><p><b>Objectif :</b> ${esc(p[3])}</p><p><b>En pratique :</b> ${esc(p[4])}</p></div>`).join('')}`).join('')}
+<div class="th"><h2 style="font-size:22px;margin:0">Laissées hors questionnaire</h2></div>
+<ul class="extra serif"><li>Broyage et restitution des sarments : pratiqué presque partout, peu discriminant.</li><li>Réduction du soufre : suit souvent celle du cuivre, déjà posée.</li><li>Prophylaxie (ébourgeonnage, effeuillage, aération des grappes) : pratiquée presque partout.</li><li>Énergies renouvelables, chai, vinification, réemploi des bouteilles : hors agroécologie au sens strict, à traiter dans un autre volet.</li><li>Irrigation goutte-à-goutte : sujet sensible, à ne pas compter comme pratique régénératrice.</li></ul>`}
+
+function render(){
+ const m=location.hash==='#methodes';
+ if(!S&&!m)return start();
+ $('nq').toggleAttribute('aria-current',!m);$('nm').toggleAttribute('aria-current',m);
+ $('foot').hidden=m;$('barw').hidden=m;
+ if(m){$('main').innerHTML=methodes();return}
+ const n=STEPS.length-1,st=STEPS[S.step];
+ $('main').innerHTML=view()+(ERR&&st==='fin'?`<div class="miss" role="alert"><b>L'envoi n'a pas abouti.</b> Vérifiez votre connexion et réessayez : vos réponses sont gardées sur cet appareil.</div>`:'');
+ const LB={id:'Coordonnées',suite:'Projets',fin:'Envoi'};
+ $('barw').innerHTML=STEPS.slice(1).map((s2,k)=>{const i=k+1,m=MISS(s2),T2=THEMES.find(t=>t.id===s2),c=m&&(i<S.step||st==='fin')?'m':i<=S.step?'d':'';return`<button type="button" data-step="${i}" class="${c}" ${i===S.step?'aria-current="step"':''} title="${esc((T2?T2.t:LB[s2])+(c==='m'?' : '+m+' sans réponse':''))}"><i></i><span class="sr">Étape ${i} : ${esc(T2?T2.t:LB[s2])}${c==='m'?', '+m+' sans réponse':''}</span></button>`}).join('');
+ $('prev').style.visibility=S.step?'visible':'hidden';
+ $('next').hidden=st==='fin'&&S.sent;
+ $('next').textContent=st==='acc'?'Commencer':st==='suite'?'Suivant':st==='fin'?(SENDING?'Envoi en cours…':'Envoyer mes réponses'):'Suivant';$('next').disabled=SENDING;
+ const T=THEMES.find(t=>t.id===st);
+ $('stepl').textContent='';
+}
+function go(d){HL=false;S.step=Math.max(0,Math.min(STEPS.length-1,S.step+d));save();render();scrollTo({top:0})}
+function jump(i){S.step=i;HL=MISS(STEPS[i])>0;save();render();const f=HL&&document.querySelector('.pr.todo');f?f.scrollIntoView({block:'center'}):scrollTo({top:0})}
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.id==='next'){if(STEPS[S.step]==='fin')submit();else go(1);return}
+ if(b.id==='prev'){go(-1);return}
+ if(b.dataset.step||b.dataset.goto){jump(+(b.dataset.step||b.dataset.goto));return}
+ const d=b.dataset;
+ if(d.p){const r=S.r[d.p]=S.r[d.p]||{};r.s=r.s===d.s?'':d.s;if(r.s!=='f'){delete r.q;delete r.x}save();const y=b.getBoundingClientRect().top;render();const nb=document.querySelector(`[data-p="${d.p}"][data-s="${d.s}"]`);if(nb)scrollBy(0,nb.getBoundingClientRect().top-y);return}
+ if(d.pp){const r=S.r[d.pp];r.q=r.q===d.v?'':d.v;save();render();return}
+ if(d.pn){const r=S.r[d.pn];r.z=r.z===d.v?'':d.v;save();render();return}
+ if(d.px){const r=S.r[d.px];r.x=r.x===d.v?'':d.v;save();render();return}
+ if(d.info){OPEN.has(d.info)?OPEN.delete(d.info):OPEN.add(d.info);render();return}
+ if(d.k){if(d.m){let a=S[d.k];const i=a.indexOf(d.v);if(i>=0)a.splice(i,1);else if(d.v==='Aucune'||d.v==='Aucun')a=S[d.k]=[d.v];else{for(const z of ['Aucune','Aucun']){const j=a.indexOf(z);if(j>=0)a.splice(j,1)}a.push(d.v);if(d.k==='certif'){const R={'AB':[[],['En conversion AB']],'En conversion AB':[[],['AB','Demeter','Biodyvin']],'Demeter':[['AB'],['En conversion AB']],'Biodyvin':[['AB'],['En conversion AB']]}[d.v];if(R){R[1].forEach(x=>{const k=a.indexOf(x);if(k>=0)a.splice(k,1)});R[0].forEach(x=>{if(!a.includes(x))a.push(x)})}}}}else S[d.k]=S[d.k]===d.v?'':d.v;save();const y=b.getBoundingClientRect().top;render();const nb=document.querySelector(`[data-k="${d.k}"][data-v="${CSS.escape(d.v)}"]`);if(nb)scrollBy(0,nb.getBoundingClientRect().top-y)}
+});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.id)S.id[t.dataset.id]=t.value;else if(t.dataset.num)S.r[t.dataset.num].v=t.value;else if(t.dataset.why)S.r[t.dataset.why].w=t.value;else if(t.id==='f-prio')S.prio=t.value;else if(t.id==='f-com')S.com=t.value;else if(t.id==='f-autre')S.autre=t.value;else if(t.id==='f-certif')S.certifAutre=t.value;save()});
+document.addEventListener('change',e=>{if(e.target.id==='f-prio'){S.prio=e.target.value;save();render()}});
+addEventListener('hashchange',()=>{if(S)render()});
+
+async function submit(){if(SENDING)return;SENDING=true;ERR='';render();
+ try{const r=await fetch(API,{method:'POST',body:JSON.stringify({action:'submit',code:S.code,data:S})});const j=await r.json();if(!j.ok)throw 0;S.sent=true;S.sentAt=j.at;save()}catch(e){ERR='x'}
+ SENDING=false;render();scrollTo({top:0})}
+function stop(t){$('foot').hidden=true;$('barw').hidden=true;$('main').innerHTML=`<div class="hero"><h1>${t}</h1></div>`}
+async function start(){
+ if(location.hash==='#methodes'){S=null;$('main').innerHTML=methodes();$('foot').hidden=true;$('barw').hidden=true}
+ if(!CODE){if(location.hash!=='#methodes')stop("Ce lien est incomplet. Ouvrez le lien personnel reçu par e-mail.");return}
+ try{const r=await fetch(API+'?code='+encodeURIComponent(CODE));const j=await r.json();if(!j.ok){stop("Ce lien n'est pas reconnu. Ouvrez le lien personnel reçu par e-mail, ou répondez à cet e-mail.");return}V=j.v}
+ catch(e){stop("Le questionnaire n'arrive pas à se charger. Vérifiez votre connexion et rechargez la page.");return}
+ S=load(CODE);render();
+ fetch(API,{method:'POST',body:JSON.stringify({action:'open',code:CODE})}).catch(()=>{});
+}
+$('main').innerHTML='<p class="serif">Chargement…</p>';
+start();
+}
+</script>
+</body>
+</html>
