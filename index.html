@@ -203,10 +203,8 @@ ${S.sent?`<div class="ok"><b>Vos réponses sont bien arrivées chez Oé.</b> Mer
 <p class="serif" style="margin-top:16px">Vous pouvez revenir en arrière pour modifier une réponse avant d'envoyer.</p>`}`
 }
 
-function methodes(){return`<p class="kick">Recensement</p><h1>Les pratiques agroécologiques en viticulture</h1><p class="lead">Les ${ALL.length} pratiques retenues dans le questionnaire, en 4 familles, et celles laissées de côté.</p>
-${THEMES.map(t=>`<div class="th"><h2 style="font-size:22px;margin:0">${esc(t.t)}</h2><span>${t.p.length}</span></div>${t.p.map(p=>`<div class="m"><h3>${esc(p[1])}</h3><p class="mh">${esc(p[2])}</p><p><b>Objectif :</b> ${esc(p[3])}</p><p><b>En pratique :</b> ${esc(p[4])}</p></div>`).join('')}`).join('')}
-<div class="th"><h2 style="font-size:22px;margin:0">Laissées hors questionnaire</h2></div>
-<ul class="extra serif"><li>Broyage et restitution des sarments : pratiqué presque partout, peu discriminant.</li><li>Réduction du soufre : suit souvent celle du cuivre, déjà posée.</li><li>Prophylaxie (ébourgeonnage, effeuillage, aération des grappes) : pratiquée presque partout.</li><li>Énergies renouvelables, chai, vinification, réemploi des bouteilles : hors agroécologie au sens strict, à traiter dans un autre volet.</li><li>Irrigation goutte-à-goutte : sujet sensible, à ne pas compter comme pratique régénératrice.</li></ul>`}
+function methodes(){return`<p class="kick">Recensement</p><h1>Les pratiques agroécologiques en viticulture</h1><p class="lead">Les ${ALL.length} pratiques retenues dans le questionnaire, en 4 familles.</p>
+${THEMES.map(t=>`<div class="th"><h2 style="font-size:22px;margin:0">${esc(t.t)}</h2><span>${t.p.length}</span></div>${t.p.map(p=>`<div class="m"><h3>${esc(p[1])}</h3><p class="mh">${esc(p[2])}</p><p><b>Objectif :</b> ${esc(p[3])}</p><p><b>En pratique :</b> ${esc(p[4])}</p></div>`).join('')}`).join('')}`}
 
 function render(){
  const m=location.hash==='#methodes';
